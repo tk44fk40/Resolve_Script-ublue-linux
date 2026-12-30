@@ -6,6 +6,8 @@
 
 - **本家リポジトリ**: [nakano000/Resolve_Script (GitHub)](https://github.com/nakano000/Resolve_Script)
 
+※無料版のDaVinci Resolveバージョン21.1からPythonスクリプト使用不可のため、実質的に **「りぞりぷと」が使用できなくなった** 模様です。Studio版での動作可否は未確認です。
+
 目次
 - [りぞりぷと (Linux/Bazzite 調整版)](#りぞりぷと-linuxbazzite-調整版)
   - [主な修正内容](#主な修正内容)
@@ -73,8 +75,8 @@ DaVinci Resolve を [davincibox][davincibox_link] コンテナにインストー
 
       ```bash
       cd ~/tmp/resolve
-      chmod +x DaVinci_Resolve_21.2.2_Linux.run
-      bash ./setup.sh ./DaVinci_Resolve_21.2.2_Linux.run
+      chmod +x DaVinci_Resolve_21.0.4_Linux.run
+      bash ./setup.sh ./DaVinci_Resolve_21.0.4_Linux.run
       ```
 
       以下のような表示になれば、インストール成功です。
