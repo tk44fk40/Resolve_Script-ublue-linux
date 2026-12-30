@@ -73,7 +73,8 @@ DaVinci Resolve を [davincibox][davincibox_link] コンテナにインストー
 
       ```bash
       cd ~/tmp/resolve
-      bash setup.sh DaVinci_Resolve_21.0.3_Linux.run distrobox
+      chmod +x DaVinci_Resolve_21.0.3_Linux.run
+      bash ./setup.sh ./DaVinci_Resolve_21.0.3_Linux.run
       ```
 
       以下のような表示になれば、インストール成功です。
