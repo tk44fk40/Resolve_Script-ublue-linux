@@ -59,7 +59,7 @@ DaVinci Resolve を [davincibox][davincibox_link] コンテナにインストー
       # 作業用ディレクトリに、ダウンロードした zip ファイルを置いてください
       # 作業用ディレクトリでインストーラー(*.run)を解凍します
       cd ~/tmp/resolve
-      unzip DaVinci_Resolve_21.0.3_Linux.zip "*.run"
+      unzip DaVinci_Resolve_21.2.2_Linux.zip "*.run"
       ```
 
    - [davincibox][davincibox_link] の GitHub リポジトリからセットアップスクリプトをダウンロードします。
@@ -73,8 +73,8 @@ DaVinci Resolve を [davincibox][davincibox_link] コンテナにインストー
 
       ```bash
       cd ~/tmp/resolve
-      chmod +x DaVinci_Resolve_21.0.3_Linux.run
-      bash ./setup.sh ./DaVinci_Resolve_21.0.3_Linux.run
+      chmod +x DaVinci_Resolve_21.2.2_Linux.run
+      bash ./setup.sh ./DaVinci_Resolve_21.2.2_Linux.run
       ```
 
       以下のような表示になれば、インストール成功です。
